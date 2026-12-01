@@ -163,3 +163,8 @@ footer {
 .social-links a:hover {
     color: #777;
 }
+
+.social-links .fa-solid {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
