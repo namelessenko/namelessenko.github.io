@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>{{ page.title }} | {{ site.title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+
+    <header>
+        <a class="site-title"
+           href="{{ '/' | relative_url }}">
+            {{ site.title }}
+        </a>
+
+        <nav>
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/about/' | relative_url }}">About</a>
+        </nav>
+    </header>
+
+    <main>
+        {{ content }}
+    </main>
+
+    <footer>
+        &copy; {{ site.time | date: "%Y" }} {{ site.author }}
+    </footer>
+
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+
+</body>
+</html>

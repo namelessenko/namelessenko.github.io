@@ -1,0 +1,32 @@
+---
+layout: default
+title: Home
+---
+
+<h1>Blog</h1>
+
+<p>blabla</p>
+
+<section class="posts">
+
+    {% for post in site.posts %}
+
+    <article class="post-preview">
+
+        <time>
+            {{ post.date | date: "%d %B %Y" }}
+        </time>
+
+        <h2>
+            <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+            </a>
+        </h2>
+
+        <p>{{ post.excerpt | strip_html }}</p>
+
+    </article>
+
+    {% endfor %}
+
+</section>

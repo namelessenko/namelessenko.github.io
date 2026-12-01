@@ -1,0 +1,11 @@
+title: My Blog
+description: Personal notes and articles
+author: Artem Nosenko
+
+url: "https://namelessenko.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: /posts/:title/
+
+theme: null
