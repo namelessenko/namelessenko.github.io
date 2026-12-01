@@ -8,7 +8,7 @@ permalink: /chess/
 
 # Chess
 
-My standard games on [Chess.com](https://www.chess.com/member/namelessenko), playing as **namelessenko**.
+My games on [Chess.com](https://www.chess.com/member/namelessenko).
 
 {% if site.data.chess.games.size > 0 %}
 <div class="chess-dashboard">
