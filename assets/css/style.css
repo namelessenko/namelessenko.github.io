@@ -24,6 +24,8 @@ body {
 
 header {
     display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid var(--border);
@@ -167,4 +169,40 @@ footer {
 .social-links .fa-solid {
     font-family: "Font Awesome 6 Free";
     font-weight: 900;
+}
+
+/* Chess section */
+.chess-dashboard h2 {
+    margin: 2rem 0 0.6rem;
+}
+
+.chess-dashboard h2 + p,
+.chess-dateline {
+    margin-top: 0;
+    color: #575757;
+    font-size: 0.9em;
+}
+
+.chess-dashboard img {
+    display: block;
+    width: 100%;
+}
+
+.chess-table-scroll {
+    overflow-x: auto;
+}
+
+.chess-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88em;
+    font-variant-numeric: tabular-nums;
+}
+
+.chess-dashboard th,
+.chess-dashboard td {
+    padding: 0.5em 0.55em;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
 }
