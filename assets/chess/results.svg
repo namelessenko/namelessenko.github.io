@@ -31,9 +31,98 @@ z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
-   <g id="text_1">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #626262" x="252" y="60.359375" transform="rotate(-0 252 60.359375)">No games with data for this chart yet</text>
+   <g id="patch_2">
+    <path d="M 42.297115 112.19976 
+L 500.99976 112.19976 
+L 500.99976 3.00024 
+L 42.297115 3.00024 
+L 42.297115 112.19976 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.297115 7.963855 
+L 395.145303 7.963855 
+L 395.145303 23.107085 
+L 42.297115 23.107085 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.297115 7.963855 
+L 217.656461 7.963855 
+L 217.656461 23.107085 
+L 42.297115 23.107085 
+z
+" clip-path="url(#p92800658cc)" style="fill: #36776a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 42.297115 50.028385 
+L 395.145303 50.028385 
+L 395.145303 65.171615 
+L 42.297115 65.171615 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 42.297115 50.028385 
+L 57.110999 50.028385 
+L 57.110999 65.171615 
+L 42.297115 65.171615 
+z
+" clip-path="url(#p92800658cc)" style="fill: #92949b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 42.297115 92.092915 
+L 395.145303 92.092915 
+L 395.145303 107.236145 
+L 42.297115 107.236145 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 42.297115 92.092915 
+L 204.972074 92.092915 
+L 204.972074 107.236145 
+L 42.297115 107.236145 
+z
+" clip-path="url(#p92800658cc)" style="fill: #af6253"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="19.334689" transform="rotate(-0 36.297115 19.334689)">Wins</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="61.399219" transform="rotate(-0 36.297115 61.399219)">Draws</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="103.463749" transform="rotate(-0 36.297115 103.463749)">Losses</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="18.294845" transform="rotate(-0 405.730749 18.294845)">1,894  (50%)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="60.359375" transform="rotate(-0 405.730749 60.359375)">160  (4%)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="102.423905" transform="rotate(-0 405.730749 102.423905)">1,757  (46%)</text>
    </g>
   </g>
  </g>
+ <defs>
+  <clipPath id="p92800658cc">
+   <rect x="42.297115" y="3.00024" width="458.702645" height="109.19952"/>
+  </clipPath>
+ </defs>
 </svg>
