@@ -1,0 +1,32 @@
+---
+layout: default
+title: Running
+permalink: /running/
+---
+
+<h1>Running</h1>
+
+<div class="running-grid">
+  {% for run in site.data.runs %}
+  <article class="run-card">
+
+    <time>{{ run.date | date: "%d %b %Y" }}</time>
+
+    <svg viewBox="0 0 130 100" class="run-route">
+      <path d="{{ run.route }}" />
+    </svg>
+
+    <div class="run-stats">
+      <div>
+        <strong>{{ run.distance }} km</strong>
+        <small>Distance</small>
+      </div>
+      <div>
+        <strong>{{ run.speed }} km/h</strong>
+        <small>Avg. speed</small>
+      </div>
+    </div>
+
+  </article>
+  {% endfor %}
+</div>
