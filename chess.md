@@ -44,7 +44,7 @@ My games on [Chess.com](https://www.chess.com/member/namelessenko).
   <h2>Recent games</h2>
   <div class="recent-boards">
     {% assign recent = site.data.chess.recent | default: site.data.chess.games %}
-    {% for game in recent limit:5 %}
+    {% for game in recent limit:10 %}
     <article class="recent-game">
       <a href="{{ game.url | escape }}">
         {% if game.board %}
