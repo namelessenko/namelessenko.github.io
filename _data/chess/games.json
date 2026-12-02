@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188549104974",
+    "end_time": 1796228872,
+    "date": "2026-12-02",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "November_Man21",
+    "rated": true,
+    "rating": 931,
+    "outcome": "win",
+    "opening": "Caro Kann Defense Exchange Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/188483377632",
     "end_time": 1796156342,
     "date": "2026-12-01",

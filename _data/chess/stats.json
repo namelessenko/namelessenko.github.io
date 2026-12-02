@@ -1,7 +1,7 @@
 {
   "username": "namelessenko",
-  "total": 3811,
-  "last_game": "2026-12-01",
+  "total": 3812,
+  "last_game": "2026-12-02",
   "by_mode": [
     {
       "name": "rapid",
@@ -14,12 +14,12 @@
     },
     {
       "name": "blitz",
-      "total": 1581,
-      "win": 795,
+      "total": 1582,
+      "win": 796,
       "draw": 59,
       "loss": 727,
-      "latest_rating": 923,
-      "peak_rating": 923
+      "latest_rating": 931,
+      "peak_rating": 931
     },
     {
       "name": "bullet",
@@ -41,7 +41,7 @@
     }
   ],
   "results": {
-    "win": 1894,
+    "win": 1895,
     "draw": 160,
     "loss": 1757
   },
@@ -58,8 +58,8 @@
     },
     {
       "name": "Caro Kann Defense Exchange Variation",
-      "games": 135,
-      "wins": 72
+      "games": 136,
+      "wins": 73
     },
     {
       "name": "Kings Pawn Opening Kings Knight Variation",

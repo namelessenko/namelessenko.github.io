@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188549104974",
+    "opponent": "November_Man21",
+    "date": "2026-12-02",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "win",
+    "reason": "by resignation",
+    "fen": "r4rk1/p1q2ppp/4p3/3p1b2/1P1P1b2/P4N2/5PPP/R3R1K1 w - - 0 19",
+    "board": "/assets/chess/recent/live-188549104974.svg"
+  },
+  {
     "url": "https://www.chess.com/game/live/188483377632",
     "opponent": "Machado_J",
     "date": "2026-12-01",
@@ -53,5 +64,49 @@
     "reason": "by checkmate",
     "fen": "7k/2pR2Q1/4r2p/1p4p1/1P6/7P/5K2/8 b - - 2 45",
     "board": "/assets/chess/recent/live-187641078276.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/187640968006",
+    "opponent": "microwavechess145",
+    "date": "2026-11-20",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "loss",
+    "reason": "by checkmate",
+    "fen": "2kr1b1r/ppp1ppp1/5n2/8/2n2Bp1/2NP2P1/PPP2P1q/R2Q1RK1 w - - 0 14",
+    "board": "/assets/chess/recent/live-187640968006.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/187634069482",
+    "opponent": "higuita123",
+    "date": "2026-11-20",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "win",
+    "reason": "by checkmate",
+    "fen": "5rk1/5ppp/QP1bp3/3p2KP/3P4/P3r1q1/8/5R2 w - - 2 31",
+    "board": "/assets/chess/recent/live-187634069482.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/187633703658",
+    "opponent": "Carry_leee",
+    "date": "2026-11-20",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "loss",
+    "reason": "by checkmate",
+    "fen": "R2k4/3r3p/8/2Q5/8/2P1P3/3PBPPP/6K1 b - - 4 35",
+    "board": "/assets/chess/recent/live-187633703658.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/187629722290",
+    "opponent": "mittens0278",
+    "date": "2026-11-20",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "win",
+    "reason": "by checkmate",
+    "fen": "6k1/pp4pp/2p1p3/4P3/6r1/7q/PPP5/4R2K w - - 10 32",
+    "board": "/assets/chess/recent/live-187629722290.svg"
   }
 ]
