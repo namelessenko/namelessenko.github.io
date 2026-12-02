@@ -132,6 +132,7 @@ class ImportTests(unittest.TestCase):
         custom = '[SetUp "1"]\n[FEN "8/P6k/8/8/8/8/8/K7 w - - 0 1"]\n\n1. a8=Q *'
         self.assertEqual(chess.final_board({"pgn": custom}).board_fen().split("/")[0], "Q7")
 
+    @patch.object(chess, "RECENT_LIMIT", 5)
     def test_five_boards_follow_archive_updates_and_partial_imports(self):
         fen = "8/7n/2pk4/3pq3/P6p/1P6/2P5/2K5 w - - 0 34"
         with TemporaryDirectory() as tmp:
