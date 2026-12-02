@@ -36,7 +36,7 @@ MODES = {"rapid": "#245c93", "blitz": "#a55e34", "bullet": "#71619c", "daily": "
 OUTCOMES = {"win": "#36776a", "draw": "#92949b", "loss": "#af6253"}
 DRAWS = {"agreed", "repetition", "stalemate", "insufficient", "50move", "timevsinsufficient"}
 LOSSES = {"checkmated", "timeout", "resigned", "lose", "abandoned"}
-RECENT_LIMIT = 5
+RECENT_LIMIT = 10
 ENDINGS = {
     "checkmated": "by checkmate", "resigned": "by resignation", "timeout": "on time",
     "abandoned": "by abandonment", "agreed": "by agreement", "repetition": "by repetition",
