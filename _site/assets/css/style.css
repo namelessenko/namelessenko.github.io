@@ -1,0 +1,272 @@
+:root {
+    --background: #faf9f6;
+    --text: #222222;
+    --muted: #777777;
+    --accent: #245c93;
+    --border: #dddddd;
+    --width: 720px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Helvetica, serif;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 30px 24px;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.activity-menu { position: relative; }
+.activity-menu summary { cursor: pointer; }
+
+.activity-menu div {
+    position: absolute;
+    z-index: 2;
+    min-width: 7rem;
+    padding: 6px 12px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.activity-menu a { display: block; }
+
+.site-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--text);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+time {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.post-preview {
+    padding: 24px 0;
+}
+
+.post-preview + .post-preview {
+    border-top: 1px solid var(--border);
+}
+
+.post-content {
+    margin: 35px 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+pre {
+    overflow-x: auto;
+    padding: 16px;
+    background: #eeeeee;
+    border-radius: 4px;
+}
+
+footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+/* running section */
+.running-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.run-card {
+    border: 1px solid #8884;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.run-card time {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.run-route {
+    width: 100%;
+    height: 180px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.run-route path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.run-stats {
+    display: flex;
+    justify-content: space-between;
+}
+
+.run-stats small {
+    display: block;
+    opacity: 0.6;
+}
+/* social links */
+.social-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.social-links a {
+    font-size: 24px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    color: #777;
+}
+
+.social-links .fa-solid {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+/* Chess section */
+.chess-dashboard h2 {
+    margin: 2rem 0 0.6rem;
+}
+
+.chess-dashboard h2 + p,
+.chess-dateline {
+    margin-top: 0;
+    color: #575757;
+    font-size: 0.9em;
+}
+
+.chess-dashboard img {
+    display: block;
+    width: 100%;
+}
+
+.chess-table-scroll {
+    overflow-x: auto;
+}
+
+.chess-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88em;
+    font-variant-numeric: tabular-nums;
+}
+
+.chess-dashboard th,
+.chess-dashboard td {
+    padding: 0.5em 0.55em;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
+}
+
+.recent-boards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+    gap: 1.5rem 1rem;
+}
+
+.recent-game a {
+    display: block;
+}
+
+.recent-game h3 {
+    margin: 0.4rem 0 0;
+    font-size: 1em;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.recent-game p {
+    margin: 0.15rem 0 0;
+    line-height: 1.4;
+}
+
+.game-result {
+    font-size: 0.95em;
+    font-weight: bold;
+}
+
+.game-result-win { color: #27604f; }
+.game-result-loss { color: #914b40; }
+.game-result-draw { color: #525960; }
+
+.game-details,
+.game-details time {
+    color: #575757;
+    font-size: 0.85rem;
+}
+
+.board-unavailable {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9em;
+}

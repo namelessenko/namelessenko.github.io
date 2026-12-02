@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="115.2pt" viewBox="0 0 504 115.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Wins, draws and losses</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Wins, draws and losses</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 115.2 
+L 504 115.2 
+L 504 0 
+L 0 0 
+L 0 115.2 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.297115 112.19976 
+L 500.99976 112.19976 
+L 500.99976 3.00024 
+L 42.297115 3.00024 
+L 42.297115 112.19976 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.297115 7.963855 
+L 395.145303 7.963855 
+L 395.145303 23.107085 
+L 42.297115 23.107085 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.297115 7.963855 
+L 217.703022 7.963855 
+L 217.703022 23.107085 
+L 42.297115 23.107085 
+z
+" clip-path="url(#p92800658cc)" style="fill: #36776a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 42.297115 50.028385 
+L 395.145303 50.028385 
+L 395.145303 65.171615 
+L 42.297115 65.171615 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 42.297115 50.028385 
+L 57.107112 50.028385 
+L 57.107112 65.171615 
+L 42.297115 65.171615 
+z
+" clip-path="url(#p92800658cc)" style="fill: #92949b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 42.297115 92.092915 
+L 395.145303 92.092915 
+L 395.145303 107.236145 
+L 42.297115 107.236145 
+z
+" clip-path="url(#p92800658cc)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 42.297115 92.092915 
+L 204.929399 92.092915 
+L 204.929399 107.236145 
+L 42.297115 107.236145 
+z
+" clip-path="url(#p92800658cc)" style="fill: #af6253"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="19.334689" transform="rotate(-0 36.297115 19.334689)">Wins</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="61.399219" transform="rotate(-0 36.297115 61.399219)">Draws</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #525252" x="36.297115" y="103.463749" transform="rotate(-0 36.297115 103.463749)">Losses</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="18.294845" transform="rotate(-0 405.730749 18.294845)">1,895  (50%)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="60.359375" transform="rotate(-0 405.730749 60.359375)">160  (4%)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="102.423905" transform="rotate(-0 405.730749 102.423905)">1,757  (46%)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p92800658cc">
+   <rect x="42.297115" y="3.00024" width="458.702645" height="109.19952"/>
+  </clipPath>
+ </defs>
+</svg>

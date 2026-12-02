@@ -23,12 +23,17 @@
             {{ site.title }}
         </a>
 
-        <nav>
-            <a href="{{ '/' | relative_url }}">Home</a>
-            <a href="{{ '/about/' | relative_url }}">About</a>
-            <a href="{{ '/running/' | relative_url }}">Running</a>
-            <a href="{{ '/chess/' | relative_url }}">Chess</a>
-        </nav>
+        <nav aria-label="Main navigation">
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/' | relative_url }}">Writing</a>
+        <details class="activity-menu">
+                    <summary>Activities</summary>
+                    <div>
+                        <a href="{{ '/running/' | relative_url }}">Running</a>
+                        <a href="{{ '/chess/' | relative_url }}">Chess</a>
+                    </div>
+        </details>
+</nav>
     </header>
 
     <main>

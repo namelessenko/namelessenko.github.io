@@ -33,6 +33,21 @@ header {
     margin-bottom: 40px;
 }
 
+.activity-menu { position: relative; }
+.activity-menu summary { cursor: pointer; }
+
+.activity-menu div {
+    position: absolute;
+    z-index: 2;
+    min-width: 7rem;
+    padding: 6px 12px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.activity-menu a { display: block; }
+
 .site-title {
     font-size: 24px;
     font-weight: bold;
@@ -70,7 +85,10 @@ time {
 
 .post-preview {
     padding: 24px 0;
-    border-bottom: 1px solid var(--border);
+}
+
+.post-preview + .post-preview {
+    border-top: 1px solid var(--border);
 }
 
 .post-content {

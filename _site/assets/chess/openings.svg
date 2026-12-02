@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="207.36pt" viewBox="0 0 504 207.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Win rate in the most played openings</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Win rate in the most played openings</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 207.36 
+L 504 207.36 
+L 504 0 
+L 0 0 
+L 0 207.36 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.00024 187.841987 
+L 500.99976 187.841987 
+L 500.99976 183.122623 
+L 3.00024 183.122623 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 3.00024 187.841987 
+L 272.943905 187.841987 
+L 272.943905 183.122623 
+L 3.00024 183.122623 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 3.00024 156.379562 
+L 500.99976 156.379562 
+L 500.99976 151.660198 
+L 3.00024 151.660198 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 3.00024 156.379562 
+L 243.413801 156.379562 
+L 243.413801 151.660198 
+L 3.00024 151.660198 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 3.00024 124.917137 
+L 500.99976 124.917137 
+L 500.99976 120.197773 
+L 3.00024 120.197773 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 3.00024 124.917137 
+L 267.562485 124.917137 
+L 267.562485 120.197773 
+L 3.00024 120.197773 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 3.00024 93.454712 
+L 500.99976 93.454712 
+L 500.99976 88.735348 
+L 3.00024 88.735348 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 3.00024 93.454712 
+L 270.308806 93.454712 
+L 270.308806 88.735348 
+L 3.00024 88.735348 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 3.00024 61.992287 
+L 500.99976 61.992287 
+L 500.99976 57.272923 
+L 3.00024 57.272923 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 3.00024 61.992287 
+L 231.641529 61.992287 
+L 231.641529 57.272923 
+L 3.00024 57.272923 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 3.00024 30.529862 
+L 500.99976 30.529862 
+L 500.99976 25.810498 
+L 3.00024 25.810498 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #e2e4e6"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 3.00024 30.529862 
+L 266.207194 30.529862 
+L 266.207194 25.810498 
+L 3.00024 25.810498 
+z
+" clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="177.739381" transform="rotate(-0 3.00024 177.739381)">Scandinavian Defense Mieses Kotrc Variation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="177.739381" transform="rotate(-0 500.99976 177.739381)">54%   (58/107)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="146.276956" transform="rotate(-0 3.00024 146.276956)">Philidor Defense</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="146.276956" transform="rotate(-0 500.99976 146.276956)">48%   (56/116)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="114.814531" transform="rotate(-0 3.00024 114.814531)">Kings Pawn Opening Kings Knight Variation</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="114.814531" transform="rotate(-0 500.99976 114.814531)">53%   (68/128)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="83.352106" transform="rotate(-0 3.00024 83.352106)">Caro Kann Defense Exchange Variation</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="83.352106" transform="rotate(-0 500.99976 83.352106)">54%   (73/136)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="51.889681" transform="rotate(-0 3.00024 51.889681)">Italian Game</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="51.889681" transform="rotate(-0 500.99976 51.889681)">46%   (73/159)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="20.427256" transform="rotate(-0 3.00024 20.427256)">Caro Kann Defense</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="20.427256" transform="rotate(-0 500.99976 20.427256)">53%   (176/333)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p530b33bdfa">
+   <rect x="3.00024" y="3.00024" width="497.99952" height="201.35952"/>
+  </clipPath>
+ </defs>
+</svg>
