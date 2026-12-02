@@ -34,7 +34,7 @@ jobs:
       - name: Commit changed dashboard data
         id: commit
         run: |
-          git add -- _data/chess/games.json _data/chess/stats.json assets/chess/{activity,openings,rating,results}.svg
+          git add -A -- _data/chess/ assets/chess/
           if git diff --cached --quiet; then
             exit 0
           fi

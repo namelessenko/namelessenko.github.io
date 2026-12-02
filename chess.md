@@ -42,15 +42,23 @@ My games on [Chess.com](https://www.chess.com/member/namelessenko).
   <img src="{{ '/assets/chess/results.svg' | relative_url }}" alt="{{ stats.results.win }} wins, {{ stats.results.draw }} draws and {{ stats.results.loss }} losses across all standard games.">
 
   <h2>Recent games</h2>
-  <div class="chess-table-scroll" tabindex="0" role="region" aria-label="Ten most recent games">
-    <table>
-      <thead><tr><th scope="col">Date (UTC)</th><th scope="col">Opponent</th><th scope="col">Color</th><th scope="col">Format</th><th scope="col">Result</th></tr></thead>
-      <tbody>
-      {% for game in site.data.chess.games limit:10 %}
-        <tr><td><time datetime="{{ game.date }}">{{ game.date | date: "%d %b %Y" }}</time></td><td><a href="{{ game.url | escape }}">{{ game.opponent | escape }}</a></td><td>{{ game.color | capitalize }}</td><td>{{ game.mode | capitalize }}</td><td>{{ game.outcome | capitalize }}</td></tr>
-      {% endfor %}
-      </tbody>
-    </table>
+  <div class="recent-boards">
+    {% assign recent = site.data.chess.recent | default: site.data.chess.games %}
+    {% for game in recent limit:5 %}
+    <article class="recent-game">
+      <a href="{{ game.url | escape }}">
+        {% if game.board %}
+        <img src="{{ game.board | relative_url }}" width="320" height="320" loading="lazy"
+             alt="Final position against {{ game.opponent | escape }}, with {{ game.color | escape }} at the bottom.">
+        {% else %}
+        <span class="board-unavailable">Final position unavailable</span>
+        {% endif %}
+        <h3>vs. {{ game.opponent | escape }}</h3>
+      </a>
+      <p class="game-result game-result-{{ game.outcome | escape }}">{% case game.outcome %}{% when 'win' %}Won{% when 'loss' %}Lost{% else %}Draw{% endcase %}{% if game.reason %} {{ game.reason | escape }}{% endif %}</p>
+      <p class="game-details"><time datetime="{{ game.date }}">{{ game.date | date: "%d %b %Y" }}</time> · {{ game.mode | capitalize }} · {{ game.color | capitalize }}</p>
+    </article>
+    {% endfor %}
   </div>
 </div>
 {% else %}

@@ -10,6 +10,7 @@ import json
 import re
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
+from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from textwrap import shorten
@@ -22,6 +23,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch, Rectangle
 from matplotlib.ticker import MaxNLocator
 import requests
+import chess
+import chess.pgn
+import chess.svg
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -32,6 +36,13 @@ MODES = {"rapid": "#245c93", "blitz": "#a55e34", "bullet": "#71619c", "daily": "
 OUTCOMES = {"win": "#36776a", "draw": "#92949b", "loss": "#af6253"}
 DRAWS = {"agreed", "repetition", "stalemate", "insufficient", "50move", "timevsinsufficient"}
 LOSSES = {"checkmated", "timeout", "resigned", "lose", "abandoned"}
+RECENT_LIMIT = 5
+ENDINGS = {
+    "checkmated": "by checkmate", "resigned": "by resignation", "timeout": "on time",
+    "abandoned": "by abandonment", "agreed": "by agreement", "repetition": "by repetition",
+    "stalemate": "by stalemate", "insufficient": "by insufficient material",
+    "50move": "by the 50-move rule", "timevsinsufficient": "on time against insufficient material",
+}
 GAME_PATH = re.compile(r"/(?:game/(live|daily)|(live|daily)/game)/(\d+)/?")
 PGN_TAG = re.compile(r'^\[(\w+)\s+"((?:[^"\\]|\\.)*)"\]\s*$', re.MULTILINE)
 
@@ -247,22 +258,89 @@ def result_plot(ax, counts):
     return True
 
 
+def final_board(raw):
+    pgn = raw.get("pgn") or ""
+    headers = dict(PGN_TAG.findall(pgn))
+    for fen in (raw.get("fen"), headers.get("CurrentPosition")):
+        if fen:
+            try:
+                board = chess.Board(fen)
+                if board.is_valid():
+                    return board
+            except ValueError:
+                pass
+    # Older archives can omit the final FEN. Replay the main line from the
+    # game's actual starting position, including custom setups in the PGN.
+    record = chess.pgn.read_game(StringIO(pgn))
+    if record and record.variations and not record.errors:
+        return record.end().board()
+    return None
+
+
+def recent_cards(games, sources, previous, stage):
+    cards = []
+    for game in reversed(games[-RECENT_LIMIT:]):
+        url = game["url"]
+        old = previous.get(url, {})
+        board = chess.Board(old["fen"]) if old.get("fen") else None
+        reason = old.get("reason", "")
+        raw = sources.get(url)
+        if raw is not None:
+            board = final_board(raw) or board
+            opponent_color = "black" if game["color"] == "white" else "white"
+            side = opponent_color if game["outcome"] == "win" else game["color"]
+            code = raw[side]["result"]
+            # A win is just 'win' on the winner's side. The losing player's
+            # result distinguishes resignation, mate and a flag fall.
+            reason = ENDINGS.get(code, "")
+            if not reason:
+                termination = dict(PGN_TAG.findall(raw.get("pgn") or "")).get("Termination")
+                reason = f"· {termination}" if termination else "· reason unavailable"
+
+        card = {key: game[key] for key in ("url", "opponent", "date", "mode", "color", "outcome")}
+        card.update(reason=reason, fen=None, board=None)
+        if board is not None:
+            kind, number = url.rsplit("/", 2)[-2:]
+            filename = f"{kind}-{number}.svg"
+            card.update(fen=board.fen(), board=f"/assets/chess/recent/{filename}")
+            svg = chess.svg.board(board, orientation=game["color"] == "white", size=320,
+                                  colors={"square light": "#efe9db", "square dark": "#91a6ad",
+                                          "margin": "#faf9f6", "coord": "#43545a"})
+            credit = "<!-- Chess piece artwork by Colin M. L. Burnett, rendered by python-chess. -->"
+            (stage / filename).write_text(credit + "\n" + svg + "\n", encoding="utf-8")
+        cards.append(card)
+    return cards
+
+
 def save_dashboard(root, raw_games):
     data = root / "_data/chess"
     assets = root / "assets/chess"
     path = data / "games.json"
     existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     indexed = {g["url"]: g for g in existing}
+    recent_path = data / "recent.json"
+    previous = {}
+    if recent_path.exists():
+        previous = {g["url"]: g for g in json.loads(recent_path.read_text(encoding="utf-8"))}
+    recent_sources = {}
     for raw in raw_games:
         game = normalize(raw)
         if game:
-            indexed[game["url"]] = game
+            url = game["url"]
+            indexed[url] = game
+            recent_sources[url] = raw
+            if len(recent_sources) > RECENT_LIMIT:
+                oldest = min(recent_sources, key=lambda u: (indexed[u]["end_time"], u))
+                del recent_sources[oldest]
     games = sorted(indexed.values(), key=lambda g: (g["end_time"], g["url"]))
     stats = summarize(games)
     # Finish all downloads and rendering before replacing any published output.
     with TemporaryDirectory(dir=root, prefix=".chess-import-") as tmp:
         stage = Path(tmp)
-        for name, obj in (("games", list(reversed(games))), ("stats", stats)):
+        board_stage = stage / "recent"
+        board_stage.mkdir()
+        cards = recent_cards(games, recent_sources, previous, board_stage)
+        for name, obj in (("games", list(reversed(games))), ("stats", stats), ("recent", cards)):
             (stage / f"{name}.json").write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         with plt.rc_context({"svg.hashsalt": "chess-dashboard", "svg.fonttype": "none", "font.size": 10,
                              "font.family": "DejaVu Sans", "text.parse_math": False}):
@@ -271,11 +349,19 @@ def save_dashboard(root, raw_games):
             chart(stage, "openings", "Win rate in the most played openings", (7, max(1.6, .48 * len(stats["top_openings"]))),
                   lambda ax: opening_plot(ax, stats["top_openings"]))
             chart(stage, "results", "Wins, draws and losses", (7, 1.6), lambda ax: result_plot(ax, stats["results"]))
-        for output in stage.iterdir():
-            dest = (data if output.suffix == ".json" else assets) / output.name
+        for output in sorted(stage.rglob("*")):
+            if output.is_dir():
+                continue
+            dest = (data if output.suffix == ".json" else assets) / output.relative_to(stage)
             dest.parent.mkdir(parents=True, exist_ok=True)
             if not dest.exists() or dest.read_bytes() != output.read_bytes():
                 output.replace(dest)
+        # A partial offline import can reuse the previous cards. Prune only
+        # our generated board files after all replacement assets are ready.
+        keep = {card["board"] for card in cards}
+        for old in (assets / "recent").glob("*.svg"):
+            if re.fullmatch(r"(live|daily)-\d+\.svg", old.name) and f"/assets/chess/recent/{old.name}" not in keep:
+                old.unlink()
     return len(games)
 
 

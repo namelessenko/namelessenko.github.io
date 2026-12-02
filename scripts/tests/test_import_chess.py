@@ -122,6 +122,46 @@ class ImportTests(unittest.TestCase):
             for p in (root / "assets/chess").glob("*.svg"):
                 self.assertIn("No games", p.read_text())
 
+    def test_final_position_uses_fen_then_replays_main_line(self):
+        fen = "8/7n/2pk4/3pq3/P6p/1P6/2P5/2K5 w - - 0 34"
+        self.assertEqual(chess.final_board({"fen": fen}).fen(), fen)
+        self.assertEqual(chess.final_board({"fen": "bad", "pgn": f'[CurrentPosition "{fen}"]'}).fen(), fen)
+        record = {"pgn": "1. f3 e5 2. g4 (2. g3) Qh4# 0-1"}
+        self.assertTrue(chess.final_board(record).is_checkmate())
+        self.assertIsNone(chess.final_board({"pgn": '[Event "No moves recorded"]'}))
+        custom = '[SetUp "1"]\n[FEN "8/P6k/8/8/8/8/8/K7 w - - 0 1"]\n\n1. a8=Q *'
+        self.assertEqual(chess.final_board({"pgn": custom}).board_fen().split("/")[0], "Q7")
+
+    def test_five_boards_follow_archive_updates_and_partial_imports(self):
+        fen = "8/7n/2pk4/3pq3/P6p/1P6/2P5/2K5 w - - 0 34"
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            games = [game(i, color="black" if i % 2 else "white", fen=fen) for i in range(1, 7)]
+            games[5]["black"]["result"] = "timeout"
+            games[4] = game(5, color="black", result="resigned", fen=fen)
+            games[3] = game(4, result="stalemate", fen=fen)
+            games[2] = game(3, color="black", pgn="")
+            chess.save_dashboard(root, [*reversed(games), games[5], game(7, rules="chess960")])
+            recent = root / "_data/chess/recent.json"
+            cards = json.loads(recent.read_text())
+            self.assertEqual([c["url"] for c in cards], [game(i)["url"] for i in range(6, 1, -1)])
+            self.assertEqual([(c["outcome"], c["reason"]) for c in cards[:3]],
+                             [("win", "on time"), ("loss", "by resignation"), ("draw", "by stalemate")])
+            self.assertIsNone(cards[3]["board"])
+            boards = root / "assets/chess/recent"
+            before = {p.name: p.read_bytes() for p in boards.iterdir()}
+            for card in cards[:2]:
+                svg = ET.parse(root / card["board"].lstrip("/")).getroot()
+                square = next(x for x in svg.iter() if "a1" in x.get("class", "").split())
+                x, y = float(square.get("x")), float(square.get("y"))
+                self.assertEqual(x < y, card["color"] == "white")
+            chess.save_dashboard(root, [games[0]])
+            self.assertEqual(cards, json.loads(recent.read_text()))
+            self.assertEqual(before, {p.name: p.read_bytes() for p in boards.iterdir()})
+            chess.save_dashboard(root, [game(8, result="checkmated", fen=fen)])
+            self.assertFalse((boards / "live-2.svg").exists())
+            self.assertEqual(json.loads(recent.read_text())[0]["reason"], "by checkmate")
+
 
 if __name__ == "__main__":
     unittest.main()
