@@ -4,29 +4,108 @@ title: Running
 permalink: /running/
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/running.css' | relative_url }}">
+<script defer src="{{ '/assets/js/running.js' | relative_url }}"></script>
+
 <h1>Running</h1>
 
-<div class="running-grid">
-  {% for run in site.data.runs %}
-  <article class="run-card">
+{% assign runs = site.data.runs %}
+{% assign total_distance = 0 %}
+{% assign longest_run = 0 %}
+{% for run in runs %}
+  {% assign total_distance = total_distance | plus: run.distance %}
+  {% assign longest_run = longest_run | at_least: run.distance %}
+{% endfor %}
 
-    <time>{{ run.date | date: "%d %b %Y" }}</time>
+<dl class="running-totals">
+  <div><dt>Total distance</dt><dd>{{ total_distance | round: 2 }} km</dd></div>
+  <div><dt>Total runs</dt><dd>{{ runs | size }}</dd></div>
+  <div><dt>Longest run</dt><dd>{% if runs.size > 0 %}{{ longest_run }} km{% else %}—{% endif %}</dd></div>
+</dl>
 
-    <svg viewBox="0 0 130 100" class="run-route">
-      <path d="{{ run.route }}" />
-    </svg>
+<section class="running-chart" aria-labelledby="monthly-title" hidden>
+  <div class="running-heading">
+    <h2 id="monthly-title">Monthly distance <small>(km)</small></h2>
+    <label>Chart year <select id="chart-year"></select></label>
+  </div>
+  <ol class="running-months"></ol>
+</section>
 
-    <div class="run-stats">
-      <div>
-        <strong>{{ run.distance }} km</strong>
-        <small>Distance</small>
+<section aria-labelledby="run-log-title">
+  <div class="running-heading">
+    <h2 id="run-log-title">Run log</h2>
+    <span id="run-count" role="status"></span>
+  </div>
+  <div class="running-controls" hidden>
+    <label>Year
+      <select id="run-year"><option value="">All years</option></select>
+    </label>
+    <label>Month
+      <select id="run-month"><option value="">All months</option></select>
+    </label>
+    <label>Distance
+      <select id="run-distance">
+        <option value="">Any distance</option>
+        <option value="short">Under 5 km</option>
+        <option value="medium">5 to under 10 km</option>
+        <option value="long">10 km and over</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="run-sort">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="fastest">Fastest first</option>
+        <option value="slowest">Slowest first</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="running-grid">
+    {% for run in runs %}
+    <details class="run-card" data-speed="{{ run.speed }}" data-distance="{{ run.distance }}">
+      <summary>
+        <span class="run-card-heading">
+          <time datetime="{{ run.date }}">{{ run.date | date: "%d %b %Y" }}</time>
+        </span>
+        {% if run.route and run.route != empty %}
+        <svg viewBox="0 0 130 100" class="run-route" role="img" aria-label="Recorded route">
+          <path d="{{ run.route | escape }}" pathLength="1"></path>
+        </svg>
+        {% else %}
+        <span class="run-no-route">Route unavailable</span>
+        {% endif %}
+        <span class="run-stats">
+          <span><strong>{{ run.distance }} km</strong><small>Distance</small></span>
+          <span><strong>{% if run.speed %}{{ run.speed }} km/h{% else %}—{% endif %}</strong><small>Avg. speed</small></span>
+        </span>
+      </summary>
+      <div class="run-stats run-details">
+        {% if run.speed and run.speed > 0 %}
+          {% assign pace_seconds = 3600.0 | divided_by: run.speed | round %}
+          {% assign seconds = pace_seconds | modulo: 60 | prepend: '0' | slice: -2, 2 %}
+          {% capture pace %}{{ pace_seconds | divided_by: 60 }}:{{ seconds }} /km{% endcapture %}
+          {% assign minutes = run.distance | times: 60.0 | divided_by: run.speed | round %}
+          {% if minutes == 0 and run.distance > 0 %}{% assign minutes = '&lt;1' %}{% endif %}
+          {% capture duration %}{{ minutes }} min{% endcapture %}
+        {% else %}
+          {% assign pace = '—' %}
+          {% assign duration = '—' %}
+        {% endif %}
+        <span>
+          <strong>{{ pace }}</strong>
+          <small>Pace</small>
+        </span>
+        <span>
+          <strong>{{ duration }}</strong>
+          <small>Est. duration</small>
+        </span>
       </div>
-      <div>
-        <strong>{{ run.speed }} km/h</strong>
-        <small>Avg. speed</small>
-      </div>
-    </div>
-
-  </article>
-  {% endfor %}
-</div>
+      {% if run.route and run.route != empty %}
+      <div class="run-legend" hidden><span>Start</span><span>Finish</span></div>
+      {% endif %}
+    </details>
+    {% endfor %}
+  </div>
+  <p id="run-empty" {% if runs.size > 0 %}hidden{% endif %}>{% if runs.size > 0 %}No runs match these filters.{% else %}No runs recorded yet.{% endif %}</p>
+</section>

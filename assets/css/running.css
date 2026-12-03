@@ -1,0 +1,271 @@
+.running-totals {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 0;
+    padding: 16px 0;
+    border-block: 1px solid var(--border);
+}
+
+.running-totals dt,
+.running-heading label,
+.running-controls label,
+#run-count,
+.run-stats small,
+.run-legend {
+    font-size: 0.85rem;
+    color: #575757;
+}
+
+.running-totals dd {
+    margin: 0;
+    font-size: clamp(1.05rem, 3.5vw, 1.5rem);
+    font-weight: bold;
+}
+
+.running-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin: 28px 0 12px;
+}
+
+.running-heading h2 {
+    margin: 0;
+}
+
+.running-heading h2 small {
+    font-size: 0.65em;
+    font-weight: normal;
+}
+
+.running-chart select,
+.running-controls select {
+    padding: 5px 6px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--background);
+    color: var(--text);
+    font: inherit;
+}
+
+.running-months {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 8px 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.running-months li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100px;
+}
+
+.month-bar {
+    width: 52%;
+    max-width: 24px;
+    background: var(--accent);
+    border-radius: 2px 2px 0 0;
+}
+
+.month-label {
+    order: 1;
+    align-self: stretch;
+    text-align: center;
+    text-decoration: none;
+    border-top: 1px solid var(--border);
+    color: #575757;
+}
+
+.running-controls:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+    gap: 8px 12px;
+    margin-bottom: 16px;
+}
+
+.running-controls select {
+    display: block;
+    width: 100%;
+}
+
+.running-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    align-items: start;
+}
+
+.run-card {
+    /* The summary owns the padding so the full card is clickable. */
+    padding: 0;
+    background: var(--background);
+}
+
+.run-card summary {
+    display: block;
+    padding: 20px;
+    border-radius: inherit;
+    cursor: pointer;
+    list-style: none;
+}
+
+.run-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.run-card summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.run-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.run-card-heading::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-right: 2px;
+    border: solid var(--muted);
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+}
+
+.run-card[open] .run-card-heading::after {
+    transform: rotate(225deg);
+}
+
+.run-route,
+.run-no-route {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    height: 180px;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+.run-no-route {
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.run-card[open] .run-route {
+    max-width: none;
+    height: 250px;
+    padding: 8px;
+}
+
+.run-markers {
+    opacity: 0;
+}
+
+.run-route:hover .run-markers,
+.run-card summary:focus-visible .run-markers,
+.run-card[open] .run-markers {
+    opacity: 1;
+}
+
+.run-start {
+    fill: var(--background);
+    stroke: var(--accent);
+    stroke-width: 1.4;
+}
+
+.run-finish {
+    fill: var(--accent);
+    stroke: var(--background);
+    stroke-width: 0.6;
+}
+
+.run-stats {
+    gap: 12px;
+    line-height: 1.45;
+}
+
+.run-stats small {
+    opacity: 1;
+}
+
+.run-details {
+    margin: 0 20px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+}
+
+.run-legend:not([hidden]) {
+    display: flex;
+    gap: 14px;
+    margin: 0 20px 14px;
+}
+
+.run-legend span::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 5px;
+    border: 1.5px solid var(--accent);
+    border-radius: 50%;
+}
+
+.run-legend span:last-child::before {
+    background: var(--accent);
+}
+
+@media (max-width: 540px) {
+    .running-months {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .running-controls:not([hidden]) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (hover: hover) {
+    .run-card:hover {
+        box-shadow: 0 4px 14px #0001;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .run-route path {
+        stroke-dasharray: 1;
+        stroke-dashoffset: 0;
+        transition: stroke-dashoffset 1.2s ease-out;
+    }
+
+    .run-card.route-pending path {
+        stroke-dashoffset: 1;
+        transition: none;
+    }
+
+    @media (hover: hover) {
+        .run-card,
+        .run-route {
+            transition: transform 160ms ease, box-shadow 160ms ease;
+        }
+
+        .run-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .run-card:hover .run-route {
+            transform: scale(1.035);
+        }
+    }
+}
