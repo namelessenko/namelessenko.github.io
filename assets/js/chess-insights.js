@@ -141,10 +141,6 @@
             if (points.length === 1) svgNode("circle", {cx: points[0][0], cy: points[0][1], r: 3, fill: modes[s.name]}, svg);
         }
         const marker = svgNode("g", {"pointer-events": "none"}, svg);
-        svg.setAttribute("aria-describedby", "rating-help");
-        const hint = el("p", "chart-instruction", "Point, tap or use ← → to inspect a day.");
-        hint.id = "rating-help";
-        plot.append(hint);
         const detail = readout("off"); // The slider announces its own value on keyboard navigation.
         let index = activeDays.length - 1;
         function select(i) {
