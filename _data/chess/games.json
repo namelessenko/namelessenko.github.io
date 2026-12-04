@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188660097980",
+    "end_time": 1796338549,
+    "date": "2026-12-03",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "MemorizingChessIsLowIQ",
+    "rated": true,
+    "rating": 931,
+    "outcome": "win",
+    "opening": "Anderssen Opening"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188658688460",
+    "end_time": 1796336736,
+    "date": "2026-12-03",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "cardinalre_chess",
+    "rated": true,
+    "rating": 923,
+    "outcome": "loss",
+    "opening": "Scandinavian Defense Mieses Kotrc Main Line"
+  },
+  {
     "url": "https://www.chess.com/game/live/188549104974",
     "end_time": 1796228872,
     "date": "2026-12-02",
@@ -42917,7 +42941,7 @@
     "date": "2024-11-02",
     "mode": "rapid",
     "color": "white",
-    "opponent": "BayernMunichchess",
+    "opponent": "z1an2008",
     "rated": true,
     "rating": 292,
     "outcome": "loss",
