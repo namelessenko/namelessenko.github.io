@@ -41,8 +41,8 @@ z
    </g>
    <g id="patch_3">
     <path d="M 3.00024 187.841987 
-L 272.943905 187.841987 
-L 272.943905 183.122623 
+L 275.055533 187.841987 
+L 275.055533 183.122623 
 L 3.00024 183.122623 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -121,8 +121,8 @@ z
    </g>
    <g id="patch_13">
     <path d="M 3.00024 30.529862 
-L 266.207194 30.529862 
-L 266.207194 25.810498 
+L 266.910165 30.529862 
+L 266.910165 25.810498 
 L 3.00024 25.810498 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -131,7 +131,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="177.739381" transform="rotate(-0 3.00024 177.739381)">Scandinavian Defense Mieses Kotrc Variation</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="177.739381" transform="rotate(-0 500.99976 177.739381)">54%   (58/107)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="177.739381" transform="rotate(-0 500.99976 177.739381)">55%   (59/108)</text>
    </g>
    <g id="text_3">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="146.276956" transform="rotate(-0 3.00024 146.276956)">Philidor Defense</text>
@@ -161,7 +161,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="20.427256" transform="rotate(-0 3.00024 20.427256)">Caro Kann Defense</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="20.427256" transform="rotate(-0 500.99976 20.427256)">53%   (176/333)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="20.427256" transform="rotate(-0 500.99976 20.427256)">53%   (177/334)</text>
    </g>
   </g>
  </g>

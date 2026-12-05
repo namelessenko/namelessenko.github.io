@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188733949488",
+    "end_time": 1796413899,
+    "date": "2026-12-04",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "reallyannie",
+    "rated": false,
+    "rating": 1039,
+    "outcome": "win",
+    "opening": "Nimzowitsch Defense Declined Williams Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188716846570",
+    "end_time": 1796401363,
+    "date": "2026-12-04",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "11jjek112oekd",
+    "rated": true,
+    "rating": 1039,
+    "outcome": "win",
+    "opening": "Scandinavian Defense Mieses Kotrc Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188705835740",
+    "end_time": 1796392976,
+    "date": "2026-12-04",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "Champ747474",
+    "rated": true,
+    "rating": 939,
+    "outcome": "win",
+    "opening": "Caro Kann Defense"
+  },
+  {
     "url": "https://www.chess.com/game/live/188660097980",
     "end_time": 1796338549,
     "date": "2026-12-03",
