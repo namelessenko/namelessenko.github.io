@@ -1,7 +1,7 @@
 {
   "username": "namelessenko",
-  "total": 3817,
-  "last_game": "2026-12-04",
+  "total": 3820,
+  "last_game": "2026-12-06",
   "by_mode": [
     {
       "name": "rapid",
@@ -14,11 +14,11 @@
     },
     {
       "name": "blitz",
-      "total": 1585,
-      "win": 798,
+      "total": 1587,
+      "win": 799,
       "draw": 59,
-      "loss": 728,
-      "latest_rating": 939,
+      "loss": 729,
+      "latest_rating": 938,
       "peak_rating": 939
     },
     {
@@ -32,18 +32,18 @@
     },
     {
       "name": "daily",
-      "total": 6,
+      "total": 7,
       "win": 3,
       "draw": 0,
-      "loss": 3,
-      "latest_rating": 884,
+      "loss": 4,
+      "latest_rating": 843,
       "peak_rating": 1200
     }
   ],
   "results": {
-    "win": 1899,
+    "win": 1900,
     "draw": 160,
-    "loss": 1758
+    "loss": 1760
   },
   "top_openings": [
     {

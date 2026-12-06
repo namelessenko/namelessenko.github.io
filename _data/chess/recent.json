@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://www.chess.com/game/daily/1045751686",
+    "opponent": "Alex_Ph-Ch",
+    "date": "2026-12-06",
+    "mode": "daily",
+    "color": "black",
+    "outcome": "loss",
+    "reason": "by resignation",
+    "fen": "5r1k/ppq3pp/5p2/4B2Q/1NP5/1P4P1/P2r2KP/2R2R2 w - - 0 31",
+    "board": "/assets/chess/recent/daily-1045751686.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188807124552",
+    "opponent": "sasozguba",
+    "date": "2026-12-05",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "win",
+    "reason": "by checkmate",
+    "fen": "4r1k1/p5Q1/4q2p/2p2p2/P1Pp1P2/6R1/3rp1PP/1R4K1 b - - 0 31",
+    "board": "/assets/chess/recent/live-188807124552.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188806687742",
+    "opponent": "enpassant_muhanid",
+    "date": "2026-12-05",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "loss",
+    "reason": "by resignation",
+    "fen": "2r1r1k1/pp1n1pb1/2pBp2P/3p1bQ1/3P2p1/2P1P3/q4P2/4R1K1 b - - 0 28",
+    "board": "/assets/chess/recent/live-188806687742.svg"
+  },
+  {
     "url": "https://www.chess.com/game/live/188733949488",
     "opponent": "reallyannie",
     "date": "2026-12-04",
@@ -75,38 +108,5 @@
     "reason": "by resignation",
     "fen": "8/7n/2pk4/3pq3/P6p/1P6/2P5/2K5 w - - 0 34",
     "board": "/assets/chess/recent/live-188483377632.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/188473614530",
-    "opponent": "Tigerace3",
-    "date": "2026-12-01",
-    "mode": "blitz",
-    "color": "white",
-    "outcome": "loss",
-    "reason": "by resignation",
-    "fen": "4R3/p5pk/7p/8/P5r1/3q1N2/5PPK/8 w - - 0 35",
-    "board": "/assets/chess/recent/live-188473614530.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/187899482110",
-    "opponent": "G4Nd0S",
-    "date": "2026-11-24",
-    "mode": "blitz",
-    "color": "white",
-    "outcome": "win",
-    "reason": "on time",
-    "fen": "8/p1P5/kp1Q4/8/P3P3/2NP4/2PK1p2/7R b - - 0 35",
-    "board": "/assets/chess/recent/live-187899482110.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/187646057718",
-    "opponent": "Solobeginne",
-    "date": "2026-11-20",
-    "mode": "blitz",
-    "color": "black",
-    "outcome": "win",
-    "reason": "on time",
-    "fen": "r7/pp1k2p1/2pPpnp1/2q1r3/2B5/1P5P/P2Q4/R2K1R2 w - - 4 32",
-    "board": "/assets/chess/recent/live-187646057718.svg"
   }
 ]
