@@ -105,8 +105,8 @@ z
    </g>
    <g id="patch_11">
     <path d="M 3.00024 61.992287 
-L 231.641529 61.992287 
-L 231.641529 57.272923 
+L 230.212521 61.992287 
+L 230.212521 57.272923 
 L 3.00024 57.272923 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -155,7 +155,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="51.889681" transform="rotate(-0 3.00024 51.889681)">Italian Game</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="51.889681" transform="rotate(-0 500.99976 51.889681)">46%   (73/159)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="51.889681" transform="rotate(-0 500.99976 51.889681)">46%   (73/160)</text>
    </g>
    <g id="text_11">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="20.427256" transform="rotate(-0 3.00024 20.427256)">Caro Kann Defense</text>

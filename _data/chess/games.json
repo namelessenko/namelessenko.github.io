@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188985937314",
+    "end_time": 1796670673,
+    "date": "2026-12-07",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "ajjubhai7200",
+    "rated": true,
+    "rating": 937,
+    "outcome": "win",
+    "opening": "Undefined"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188985673286",
+    "end_time": 1796670333,
+    "date": "2026-12-07",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "bahaamahmoud84",
+    "rated": true,
+    "rating": 930,
+    "outcome": "loss",
+    "opening": "Italian Game"
+  },
+  {
     "url": "https://www.chess.com/game/daily/1045751686",
     "end_time": 1796556333,
     "date": "2026-12-06",

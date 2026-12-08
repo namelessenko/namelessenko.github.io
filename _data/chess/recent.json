@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.chess.com/game/live/188985937314",
+    "opponent": "ajjubhai7200",
+    "date": "2026-12-07",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "win",
+    "reason": "by checkmate",
+    "fen": "3r4/1Q1n1p1p/1B6/3pp1k1/P2K2P1/1P1PPb2/8/2q5 w - - 0 36",
+    "board": "/assets/chess/recent/live-188985937314.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/188985673286",
+    "opponent": "bahaamahmoud84",
+    "date": "2026-12-07",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "loss",
+    "reason": "by checkmate",
+    "fen": "r6k/ppp3pp/2n2nb1/8/5Q2/1BP3R1/P1P2PPP/3q2K1 w - - 1 22",
+    "board": "/assets/chess/recent/live-188985673286.svg"
+  },
+  {
     "url": "https://www.chess.com/game/daily/1045751686",
     "opponent": "Alex_Ph-Ch",
     "date": "2026-12-06",
@@ -86,27 +108,5 @@
     "reason": "by resignation",
     "fen": "5rk1/5pp1/P3p2p/2Q5/2P4B/3b4/5PPP/3qNK2 w - - 3 34",
     "board": "/assets/chess/recent/live-188658688460.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/188549104974",
-    "opponent": "November_Man21",
-    "date": "2026-12-02",
-    "mode": "blitz",
-    "color": "black",
-    "outcome": "win",
-    "reason": "by resignation",
-    "fen": "r4rk1/p1q2ppp/4p3/3p1b2/1P1P1b2/P4N2/5PPP/R3R1K1 w - - 0 19",
-    "board": "/assets/chess/recent/live-188549104974.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/188483377632",
-    "opponent": "Machado_J",
-    "date": "2026-12-01",
-    "mode": "blitz",
-    "color": "black",
-    "outcome": "win",
-    "reason": "by resignation",
-    "fen": "8/7n/2pk4/3pq3/P6p/1P6/2P5/2K5 w - - 0 34",
-    "board": "/assets/chess/recent/live-188483377632.svg"
   }
 ]
