@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189074565022",
+    "end_time": 1796755707,
+    "date": "2026-12-08",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "marystreetJJ",
+    "rated": true,
+    "rating": 937,
+    "outcome": "win",
+    "opening": "Caro Kann Defense Advance Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/189074222940",
+    "end_time": 1796755311,
+    "date": "2026-12-08",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "abinash_dahal805",
+    "rated": true,
+    "rating": 929,
+    "outcome": "loss",
+    "opening": "Giuoco Piano Game...5.c3 Nf6"
+  },
+  {
     "url": "https://www.chess.com/game/live/188985937314",
     "end_time": 1796670673,
     "date": "2026-12-07",
@@ -16097,7 +16121,7 @@
     "date": "2026-06-01",
     "mode": "blitz",
     "color": "black",
-    "opponent": "Karp0ff",
+    "opponent": "to_TAL_chess1992",
     "rated": true,
     "rating": 707,
     "outcome": "loss",
@@ -39149,7 +39173,7 @@
     "date": "2025-01-12",
     "mode": "rapid",
     "color": "black",
-    "opponent": "SujithKumar07",
+    "opponent": "Chesscreatives007",
     "rated": true,
     "rating": 547,
     "outcome": "loss",
