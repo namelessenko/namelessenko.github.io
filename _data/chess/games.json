@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189259253758",
+    "end_time": 1796927994,
+    "date": "2026-12-10",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "bleufool",
+    "rated": true,
+    "rating": 1041,
+    "outcome": "win",
+    "opening": "French Defense Exchange Variation...4.Nf3 Nf6"
+  },
+  {
+    "url": "https://www.chess.com/game/live/189258720694",
+    "end_time": 1796927909,
+    "date": "2026-12-10",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "majdsharka",
+    "rated": true,
+    "rating": 1028,
+    "outcome": "loss",
+    "opening": "Caro Kann Defense Classical Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/189257571944",
     "end_time": 1796927528,
     "date": "2026-12-10",
