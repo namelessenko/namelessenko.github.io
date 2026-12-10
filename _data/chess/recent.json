@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189257571944",
+    "opponent": "Kairu_Sawatar1",
+    "date": "2026-12-10",
+    "mode": "rapid",
+    "color": "black",
+    "outcome": "loss",
+    "reason": "by checkmate",
+    "fen": "8/pp6/2p1R1Qk/3p3p/7P/1P4K1/P7/8 b - - 0 47",
+    "board": "/assets/chess/recent/live-189257571944.svg"
+  },
+  {
     "url": "https://www.chess.com/game/live/189246941904",
     "opponent": "PabloAcosta82",
     "date": "2026-12-10",
@@ -97,16 +108,5 @@
     "reason": "by resignation",
     "fen": "5r1k/ppq3pp/5p2/4B2Q/1NP5/1P4P1/P2r2KP/2R2R2 w - - 0 31",
     "board": "/assets/chess/recent/daily-1045751686.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/188807124552",
-    "opponent": "sasozguba",
-    "date": "2026-12-05",
-    "mode": "blitz",
-    "color": "white",
-    "outcome": "win",
-    "reason": "by checkmate",
-    "fen": "4r1k1/p5Q1/4q2p/2p2p2/P1Pp1P2/6R1/3rp1PP/1R4K1 b - - 0 31",
-    "board": "/assets/chess/recent/live-188807124552.svg"
   }
 ]

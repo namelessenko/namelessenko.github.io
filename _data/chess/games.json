@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189257571944",
+    "end_time": 1796927528,
+    "date": "2026-12-10",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "Kairu_Sawatar1",
+    "rated": true,
+    "rating": 1041,
+    "outcome": "loss",
+    "opening": "Nimzowitsch Larsen Attack Classical Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/189246941904",
     "end_time": 1796919864,
     "date": "2026-12-10",

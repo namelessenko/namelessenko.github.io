@@ -1,15 +1,15 @@
 {
   "username": "namelessenko",
-  "total": 3828,
+  "total": 3829,
   "last_game": "2026-12-10",
   "by_mode": [
     {
       "name": "rapid",
-      "total": 2153,
+      "total": 2154,
       "win": 1063,
       "draw": 101,
-      "loss": 989,
-      "latest_rating": 1054,
+      "loss": 990,
+      "latest_rating": 1041,
       "peak_rating": 1075
     },
     {
@@ -43,7 +43,7 @@
   "results": {
     "win": 1906,
     "draw": 160,
-    "loss": 1762
+    "loss": 1763
   },
   "top_openings": [
     {
