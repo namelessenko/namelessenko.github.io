@@ -1,25 +1,25 @@
 {
   "username": "namelessenko",
-  "total": 3824,
-  "last_game": "2026-12-08",
+  "total": 3828,
+  "last_game": "2026-12-10",
   "by_mode": [
     {
       "name": "rapid",
-      "total": 2152,
-      "win": 1062,
+      "total": 2153,
+      "win": 1063,
       "draw": 101,
       "loss": 989,
-      "latest_rating": 1039,
+      "latest_rating": 1054,
       "peak_rating": 1075
     },
     {
       "name": "blitz",
-      "total": 1591,
-      "win": 801,
+      "total": 1594,
+      "win": 804,
       "draw": 59,
       "loss": 731,
-      "latest_rating": 937,
-      "peak_rating": 939
+      "latest_rating": 961,
+      "peak_rating": 961
     },
     {
       "name": "bullet",
@@ -41,15 +41,15 @@
     }
   ],
   "results": {
-    "win": 1902,
+    "win": 1906,
     "draw": 160,
     "loss": 1762
   },
   "top_openings": [
     {
       "name": "Caro Kann Defense",
-      "games": 334,
-      "wins": 177
+      "games": 336,
+      "wins": 179
     },
     {
       "name": "Italian Game",
