@@ -1,15 +1,15 @@
 {
   "username": "namelessenko",
-  "total": 3831,
-  "last_game": "2026-12-10",
+  "total": 3840,
+  "last_game": "2026-12-11",
   "by_mode": [
     {
       "name": "rapid",
-      "total": 2156,
-      "win": 1064,
+      "total": 2164,
+      "win": 1069,
       "draw": 101,
-      "loss": 991,
-      "latest_rating": 1041,
+      "loss": 994,
+      "latest_rating": 1060,
       "peak_rating": 1075
     },
     {
@@ -32,28 +32,28 @@
     },
     {
       "name": "daily",
-      "total": 7,
+      "total": 8,
       "win": 3,
       "draw": 0,
-      "loss": 4,
-      "latest_rating": 843,
+      "loss": 5,
+      "latest_rating": 816,
       "peak_rating": 1200
     }
   ],
   "results": {
-    "win": 1907,
+    "win": 1912,
     "draw": 160,
-    "loss": 1764
+    "loss": 1768
   },
   "top_openings": [
     {
       "name": "Caro Kann Defense",
-      "games": 336,
-      "wins": 179
+      "games": 338,
+      "wins": 180
     },
     {
       "name": "Italian Game",
-      "games": 160,
+      "games": 161,
       "wins": 73
     },
     {
@@ -63,12 +63,12 @@
     },
     {
       "name": "Kings Pawn Opening Kings Knight Variation",
-      "games": 128,
-      "wins": 68
+      "games": 129,
+      "wins": 69
     },
     {
       "name": "Philidor Defense",
-      "games": 116,
+      "games": 117,
       "wins": 56
     },
     {
