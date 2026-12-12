@@ -1,5 +1,29 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189428934002",
+    "end_time": 1797085331,
+    "date": "2026-12-12",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "CIENFUEGOS5813",
+    "rated": true,
+    "rating": 1079,
+    "outcome": "win",
+    "opening": "Reti Opening Nimzowitsch Larsen Attack"
+  },
+  {
+    "url": "https://www.chess.com/game/live/189422407974",
+    "end_time": 1797079997,
+    "date": "2026-12-12",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "olz00",
+    "rated": true,
+    "rating": 1069,
+    "outcome": "win",
+    "opening": "Caro Kann Defense Advance Short Variation with 4 Nf3...e6"
+  },
+  {
     "url": "https://www.chess.com/game/daily/1083228740",
     "end_time": 1797015064,
     "date": "2026-12-11",
@@ -2981,7 +3005,7 @@
     "date": "2026-10-17",
     "mode": "blitz",
     "color": "white",
-    "opponent": "Domingos_Jr",
+    "opponent": "Mambo_Jr",
     "rated": true,
     "rating": 853,
     "outcome": "win",
