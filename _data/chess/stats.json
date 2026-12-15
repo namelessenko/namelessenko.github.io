@@ -1,7 +1,7 @@
 {
   "username": "namelessenko",
-  "total": 3842,
-  "last_game": "2026-12-12",
+  "total": 3847,
+  "last_game": "2026-12-15",
   "by_mode": [
     {
       "name": "rapid",
@@ -14,20 +14,20 @@
     },
     {
       "name": "blitz",
-      "total": 1594,
-      "win": 804,
+      "total": 1595,
+      "win": 805,
       "draw": 59,
       "loss": 731,
-      "latest_rating": 961,
-      "peak_rating": 961
+      "latest_rating": 969,
+      "peak_rating": 969
     },
     {
       "name": "bullet",
-      "total": 74,
-      "win": 36,
+      "total": 78,
+      "win": 38,
       "draw": 0,
-      "loss": 38,
-      "latest_rating": 547,
+      "loss": 40,
+      "latest_rating": 552,
       "peak_rating": 1085
     },
     {
@@ -41,9 +41,9 @@
     }
   ],
   "results": {
-    "win": 1914,
+    "win": 1917,
     "draw": 160,
-    "loss": 1768
+    "loss": 1770
   },
   "top_openings": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "name": "Scandinavian Defense Mieses Kotrc Variation",
-      "games": 108,
+      "games": 109,
       "wins": 59
     }
   ]
