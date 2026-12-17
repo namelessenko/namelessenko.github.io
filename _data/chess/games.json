@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://www.chess.com/game/live/189867879858",
+    "end_time": 1797454540,
+    "date": "2026-12-16",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "Crafter_Chess",
+    "rated": true,
+    "rating": 945,
+    "outcome": "loss",
+    "opening": "Caro Kann Defense Advance Short Variation with 4 Nf3...e6"
+  },
+  {
+    "url": "https://www.chess.com/game/live/189867552910",
+    "end_time": 1797454478,
+    "date": "2026-12-16",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "Woblen",
+    "rated": true,
+    "rating": 954,
+    "outcome": "loss",
+    "opening": "Queens Pawn Opening Zukertort Variation...3.e3 Bf5"
+  },
+  {
+    "url": "https://www.chess.com/game/live/189867013746",
+    "end_time": 1797454127,
+    "date": "2026-12-16",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "ex1l3ab",
+    "rated": true,
+    "rating": 961,
+    "outcome": "loss",
+    "opening": "Pirc Defense Modern Defense Geller System"
+  },
+  {
     "url": "https://www.chess.com/game/live/189709698110",
     "end_time": 1797333957,
     "date": "2026-12-15",
