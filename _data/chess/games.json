@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.chess.com/game/live/190034797004",
+    "end_time": 1797601284,
+    "date": "2026-12-18",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "WilsonTheOne",
+    "rated": true,
+    "rating": 953,
+    "outcome": "win",
+    "opening": "Reti Opening Queenside Fianchetto Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/189867879858",
     "end_time": 1797454540,
     "date": "2026-12-16",
