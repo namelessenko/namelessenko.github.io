@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://www.chess.com/game/live/190238320398",
+    "end_time": 1797773890,
+    "date": "2026-12-20",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "kiki_trum",
+    "rated": true,
+    "rating": 929,
+    "outcome": "win",
+    "opening": "Queens Pawn Opening Zukertort Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190236978098",
+    "end_time": 1797773121,
+    "date": "2026-12-20",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "mat_gatdot",
+    "rated": true,
+    "rating": 921,
+    "outcome": "loss",
+    "opening": "Kings Pawn Opening Kings Knight Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190226174308",
+    "end_time": 1797765016,
+    "date": "2026-12-20",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "matrix1991",
+    "rated": true,
+    "rating": 929,
+    "outcome": "loss",
+    "opening": "Caro Kann Defense Exchange Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/190157068258",
     "end_time": 1797700806,
     "date": "2026-12-19",
