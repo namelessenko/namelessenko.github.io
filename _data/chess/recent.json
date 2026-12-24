@@ -1,112 +1,112 @@
 [
   {
-    "url": "https://www.chess.com/game/live/190238320398",
-    "opponent": "kiki_trum",
-    "date": "2026-12-20",
-    "mode": "blitz",
+    "url": "https://www.chess.com/game/live/190572916530",
+    "opponent": "dajiji123",
+    "date": "2026-12-23",
+    "mode": "rapid",
     "color": "black",
-    "outcome": "win",
-    "reason": "by checkmate",
-    "fen": "6k1/1p4p1/2p1p2p/3pBp2/1P4qP/6PK/r7/1R4R1 w - - 2 39",
-    "board": "/assets/chess/recent/live-190238320398.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/190236978098",
-    "opponent": "mat_gatdot",
-    "date": "2026-12-20",
-    "mode": "blitz",
-    "color": "white",
-    "outcome": "loss",
-    "reason": "on time",
-    "fen": "8/6pk/7r/p1p5/1p1p4/P1PK4/1P2QP2/8 w - - 0 51",
-    "board": "/assets/chess/recent/live-190236978098.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/190226174308",
-    "opponent": "matrix1991",
-    "date": "2026-12-20",
-    "mode": "blitz",
-    "color": "black",
-    "outcome": "loss",
-    "reason": "by checkmate",
-    "fen": "r6k/1R5Q/4p1p1/3p4/8/6PP/q4PK1/8 b - - 0 29",
-    "board": "/assets/chess/recent/live-190226174308.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/190157068258",
-    "opponent": "iamraghav1989",
-    "date": "2026-12-19",
-    "mode": "blitz",
-    "color": "white",
     "outcome": "win",
     "reason": "by resignation",
-    "fen": "8/3k4/8/3p4/R7/3K4/5P2/8 b - - 0 48",
-    "board": "/assets/chess/recent/live-190157068258.svg"
+    "fen": "r1b1k2r/1p3ppp/p1n1pn2/2bp4/B7/2NP4/PPP2PPq/R2QRK2 w kq - 0 14",
+    "board": "/assets/chess/recent/live-190572916530.svg"
   },
   {
-    "url": "https://www.chess.com/game/live/190156662224",
-    "opponent": "Tuukka_S",
-    "date": "2026-12-19",
-    "mode": "blitz",
+    "url": "https://www.chess.com/game/live/190572257708",
+    "opponent": "aarush737373",
+    "date": "2026-12-23",
+    "mode": "rapid",
+    "color": "white",
+    "outcome": "loss",
+    "reason": "by resignation",
+    "fen": "2k5/ppp3p1/5n1p/8/NPrb4/7P/P5PK/3R4 b - - 1 27",
+    "board": "/assets/chess/recent/live-190572257708.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190571429966",
+    "opponent": "lopestecgmp",
+    "date": "2026-12-23",
+    "mode": "rapid",
     "color": "black",
     "outcome": "loss",
     "reason": "by resignation",
-    "fen": "8/5R2/1p3RB1/6k1/3p2r1/8/2PP1K2/8 b - - 2 40",
-    "board": "/assets/chess/recent/live-190156662224.svg"
+    "fen": "3r4/6pk/p4b1p/8/3N1P2/P2RKNP1/7P/3R4 w - - 10 35",
+    "board": "/assets/chess/recent/live-190571429966.svg"
   },
   {
-    "url": "https://www.chess.com/game/live/190156417042",
-    "opponent": "olastro",
-    "date": "2026-12-19",
-    "mode": "blitz",
+    "url": "https://www.chess.com/game/live/190570141008",
+    "opponent": "Andrei123321123321",
+    "date": "2026-12-23",
+    "mode": "rapid",
     "color": "black",
     "outcome": "loss",
     "reason": "by checkmate",
-    "fen": "2rqk2r/3Nb3/p1p1ppQp/3pN1p1/3P4/6PP/PPP3P1/R4RK1 b k - 0 19",
-    "board": "/assets/chess/recent/live-190156417042.svg"
+    "fen": "5Qk1/1p4p1/p6p/2P2Q1P/1q6/1P6/P5P1/6K1 b - - 0 38",
+    "board": "/assets/chess/recent/live-190570141008.svg"
   },
   {
-    "url": "https://www.chess.com/game/live/190154531712",
-    "opponent": "girlovemyswag",
-    "date": "2026-12-19",
-    "mode": "blitz",
-    "color": "white",
-    "outcome": "loss",
-    "reason": "by resignation",
-    "fen": "8/pp6/6pk/3b4/r7/7P/8/6K1 w - - 0 41",
-    "board": "/assets/chess/recent/live-190154531712.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/190150043028",
-    "opponent": "ThorFinnen",
-    "date": "2026-12-19",
-    "mode": "blitz",
-    "color": "white",
+    "url": "https://www.chess.com/game/live/190555493790",
+    "opponent": "DoubleQQ",
+    "date": "2026-12-23",
+    "mode": "rapid",
+    "color": "black",
     "outcome": "win",
-    "reason": "on time",
-    "fen": "5r1k/1p4p1/p1p4p/3q4/PP2R3/4K2P/5p2/R4Q2 b - - 9 44",
-    "board": "/assets/chess/recent/live-190150043028.svg"
+    "reason": "by resignation",
+    "fen": "6k1/6pp/1p2p3/p5P1/7P/2B5/PP1K4/7q w - - 0 31",
+    "board": "/assets/chess/recent/live-190555493790.svg"
   },
   {
-    "url": "https://www.chess.com/game/live/190149611456",
-    "opponent": "danvoc40",
-    "date": "2026-12-19",
-    "mode": "blitz",
+    "url": "https://www.chess.com/game/live/190554756122",
+    "opponent": "DoubleQQ",
+    "date": "2026-12-23",
+    "mode": "rapid",
     "color": "white",
     "outcome": "loss",
     "reason": "by resignation",
-    "fen": "8/p7/8/7p/8/5P1P/P1k1K1P1/3q4 w - - 0 49",
-    "board": "/assets/chess/recent/live-190149611456.svg"
+    "fen": "2k5/1p6/p1p5/P1R1p1p1/5q2/1K1Pr3/2B5/8 w - - 0 44",
+    "board": "/assets/chess/recent/live-190554756122.svg"
   },
   {
-    "url": "https://www.chess.com/game/live/190144994940",
-    "opponent": "EricBalk1nd",
-    "date": "2026-12-19",
+    "url": "https://www.chess.com/game/live/190553919898",
+    "opponent": "hutsolivier1",
+    "date": "2026-12-23",
     "mode": "blitz",
     "color": "black",
     "outcome": "win",
     "reason": "by resignation",
-    "fen": "4k3/pp2r2p/3R1p2/5n2/P1P5/1P5P/6P1/6K1 w - - 0 30",
-    "board": "/assets/chess/recent/live-190144994940.svg"
+    "fen": "r5k1/6pp/p4r2/8/3Pq1P1/8/PPP2P1K/R7 w - - 0 23",
+    "board": "/assets/chess/recent/live-190553919898.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190552968922",
+    "opponent": "manitgaur",
+    "date": "2026-12-23",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "win",
+    "reason": "by resignation",
+    "fen": "5rk1/pppr1ppp/2n4B/4p3/PPn1P3/2P2N1P/2K1N3/R1Q4R b - - 0 21",
+    "board": "/assets/chess/recent/live-190552968922.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190552832582",
+    "opponent": "notbadonce",
+    "date": "2026-12-23",
+    "mode": "blitz",
+    "color": "black",
+    "outcome": "loss",
+    "reason": "by resignation",
+    "fen": "rn1qk1nr/p4pBp/4p3/3p4/2pNb3/1P2PNP1/P1PP1PBP/R2QK2R b KQkq - 0 12",
+    "board": "/assets/chess/recent/live-190552832582.svg"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190549256158",
+    "opponent": "Ribitxemi",
+    "date": "2026-12-23",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "win",
+    "reason": "by checkmate",
+    "fen": "4RQk1/p4p1p/6p1/q7/2p4N/P7/1P3PPP/3R2K1 b - - 0 30",
+    "board": "/assets/chess/recent/live-190549256158.svg"
   }
 ]

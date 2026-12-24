@@ -50,8 +50,8 @@ z
    </g>
    <g id="patch_4">
     <path d="M 42.297115 7.963855 
-L 217.898932 7.963855 
-L 217.898932 23.107085 
+L 217.674587 7.963855 
+L 217.674587 23.107085 
 L 42.297115 23.107085 
 z
 " clip-path="url(#p92800658cc)" style="fill: #36776a"/>
@@ -66,8 +66,8 @@ z
    </g>
    <g id="patch_6">
     <path d="M 42.297115 50.028385 
-L 56.915372 50.028385 
-L 56.915372 65.171615 
+L 56.949825 50.028385 
+L 56.949825 65.171615 
 L 42.297115 65.171615 
 z
 " clip-path="url(#p92800658cc)" style="fill: #92949b"/>
@@ -82,8 +82,8 @@ z
    </g>
    <g id="patch_8">
     <path d="M 42.297115 92.092915 
-L 204.925229 92.092915 
-L 204.925229 107.236145 
+L 205.115121 92.092915 
+L 205.115121 107.236145 
 L 42.297115 107.236145 
 z
 " clip-path="url(#p92800658cc)" style="fill: #af6253"/>
@@ -110,13 +110,13 @@ z
     </g>
    </g>
    <g id="text_4">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="18.294845" transform="rotate(-0 405.730749 18.294845)">1,922  (50%)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="18.294845" transform="rotate(-0 405.730749 18.294845)">1,927  (50%)</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="60.359375" transform="rotate(-0 405.730749 60.359375)">160  (4%)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="60.359375" transform="rotate(-0 405.730749 60.359375)">161  (4%)</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="102.423905" transform="rotate(-0 405.730749 102.423905)">1,780  (46%)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.730749" y="102.423905" transform="rotate(-0 405.730749 102.423905)">1,789  (46%)</text>
    </g>
   </g>
  </g>
