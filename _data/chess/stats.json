@@ -1,16 +1,16 @@
 {
   "username": "namelessenko",
-  "total": 3877,
-  "last_game": "2026-12-23",
+  "total": 3883,
+  "last_game": "2026-12-24",
   "by_mode": [
     {
       "name": "rapid",
-      "total": 2172,
-      "win": 1073,
-      "draw": 101,
-      "loss": 998,
-      "latest_rating": 1059,
-      "peak_rating": 1079
+      "total": 2178,
+      "win": 1077,
+      "draw": 102,
+      "loss": 999,
+      "latest_rating": 1083,
+      "peak_rating": 1083
     },
     {
       "name": "blitz",
@@ -41,14 +41,14 @@
     }
   ],
   "results": {
-    "win": 1927,
-    "draw": 161,
-    "loss": 1789
+    "win": 1931,
+    "draw": 162,
+    "loss": 1790
   },
   "top_openings": [
     {
       "name": "Caro Kann Defense",
-      "games": 342,
+      "games": 343,
       "wins": 182
     },
     {
@@ -73,8 +73,8 @@
     },
     {
       "name": "Scandinavian Defense Mieses Kotrc Variation",
-      "games": 109,
-      "wins": 59
+      "games": 110,
+      "wins": 60
     }
   ]
 }

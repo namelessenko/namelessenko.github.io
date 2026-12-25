@@ -1,5 +1,77 @@
 [
   {
+    "url": "https://www.chess.com/game/live/190704125622",
+    "end_time": 1798149833,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "MHMD_Gg20",
+    "rated": true,
+    "rating": 1083,
+    "outcome": "win",
+    "opening": "Giuoco Piano Game Main Line Giuoco Pianissimo Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190699986634",
+    "end_time": 1798146937,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "rikito2121",
+    "rated": true,
+    "rating": 1075,
+    "outcome": "draw",
+    "opening": "Queens Pawn Opening Accelerated London System"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190699366882",
+    "end_time": 1798145968,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "Witcher_ct",
+    "rated": true,
+    "rating": 1075,
+    "outcome": "win",
+    "opening": "Scandinavian Defense Mieses Kotrc Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190698838206",
+    "end_time": 1798145660,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "black",
+    "opponent": "Memphis-Raines22",
+    "rated": true,
+    "rating": 1067,
+    "outcome": "loss",
+    "opening": "Caro Kann Defense"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190697503144",
+    "end_time": 1798145221,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "irkad7784",
+    "rated": true,
+    "rating": 1076,
+    "outcome": "win",
+    "opening": "Sicilian Defense French Variation"
+  },
+  {
+    "url": "https://www.chess.com/game/live/190681843924",
+    "end_time": 1798134725,
+    "date": "2026-12-24",
+    "mode": "rapid",
+    "color": "white",
+    "opponent": "gobssjblue",
+    "rated": true,
+    "rating": 1068,
+    "outcome": "win",
+    "opening": "Giuoco Piano Game Giuoco Pianissimo Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/190572916530",
     "end_time": 1798046181,
     "date": "2026-12-23",
