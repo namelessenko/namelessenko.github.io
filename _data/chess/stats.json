@@ -1,24 +1,24 @@
 {
   "username": "namelessenko",
-  "total": 3883,
-  "last_game": "2026-12-24",
+  "total": 3903,
+  "last_game": "2026-12-25",
   "by_mode": [
     {
       "name": "rapid",
-      "total": 2178,
-      "win": 1077,
+      "total": 2181,
+      "win": 1079,
       "draw": 102,
-      "loss": 999,
-      "latest_rating": 1083,
-      "peak_rating": 1083
+      "loss": 1000,
+      "latest_rating": 1091,
+      "peak_rating": 1091
     },
     {
       "name": "blitz",
-      "total": 1619,
-      "win": 813,
-      "draw": 60,
-      "loss": 746,
-      "latest_rating": 912,
+      "total": 1636,
+      "win": 820,
+      "draw": 61,
+      "loss": 755,
+      "latest_rating": 895,
       "peak_rating": 969
     },
     {
@@ -41,9 +41,9 @@
     }
   ],
   "results": {
-    "win": 1931,
-    "draw": 162,
-    "loss": 1790
+    "win": 1940,
+    "draw": 163,
+    "loss": 1800
   },
   "top_openings": [
     {
@@ -53,23 +53,23 @@
     },
     {
       "name": "Italian Game",
-      "games": 162,
+      "games": 165,
       "wins": 73
     },
     {
       "name": "Caro Kann Defense Exchange Variation",
-      "games": 139,
-      "wins": 74
+      "games": 141,
+      "wins": 76
     },
     {
       "name": "Kings Pawn Opening Kings Knight Variation",
-      "games": 130,
+      "games": 131,
       "wins": 69
     },
     {
       "name": "Philidor Defense",
-      "games": 117,
-      "wins": 56
+      "games": 118,
+      "wins": 57
     },
     {
       "name": "Scandinavian Defense Mieses Kotrc Variation",
