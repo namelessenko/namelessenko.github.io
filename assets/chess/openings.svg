@@ -41,8 +41,8 @@ z
    </g>
    <g id="patch_3">
     <path d="M 3.00024 187.841987 
-L 274.636342 187.841987 
-L 274.636342 183.122623 
+L 269.785697 187.841987 
+L 269.785697 183.122623 
 L 3.00024 183.122623 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -89,8 +89,8 @@ z
    </g>
    <g id="patch_9">
     <path d="M 3.00024 93.454712 
-L 271.425513 93.454712 
-L 271.425513 88.735348 
+L 264.020678 93.454712 
+L 264.020678 88.735348 
 L 3.00024 88.735348 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -121,8 +121,8 @@ z
    </g>
    <g id="patch_13">
     <path d="M 3.00024 30.529862 
-L 267.244883 30.529862 
-L 267.244883 25.810498 
+L 267.06915 30.529862 
+L 267.06915 25.810498 
 L 3.00024 25.810498 
 z
 " clip-path="url(#p530b33bdfa)" style="fill: #245c93"/>
@@ -131,7 +131,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="177.739381" transform="rotate(-0 3.00024 177.739381)">Scandinavian Defense Mieses Kotrc Variation</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="177.739381" transform="rotate(-0 500.99976 177.739381)">55%   (60/110)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="177.739381" transform="rotate(-0 500.99976 177.739381)">54%   (60/112)</text>
    </g>
    <g id="text_3">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="146.276956" transform="rotate(-0 3.00024 146.276956)">Philidor Defense</text>
@@ -149,7 +149,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="83.352106" transform="rotate(-0 3.00024 83.352106)">Caro Kann Defense Exchange Variation</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="83.352106" transform="rotate(-0 500.99976 83.352106)">54%   (76/141)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="83.352106" transform="rotate(-0 500.99976 83.352106)">52%   (76/145)</text>
    </g>
    <g id="text_9">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="51.889681" transform="rotate(-0 3.00024 51.889681)">Italian Game</text>
@@ -161,7 +161,7 @@ z
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="3.00024" y="20.427256" transform="rotate(-0 3.00024 20.427256)">Caro Kann Defense</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="20.427256" transform="rotate(-0 500.99976 20.427256)">53%   (182/343)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="500.99976" y="20.427256" transform="rotate(-0 500.99976 20.427256)">53%   (184/347)</text>
    </g>
   </g>
  </g>
