@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.chess.com/game/live/191066931762",
+    "end_time": 1798458893,
+    "date": "2026-12-28",
+    "mode": "blitz",
+    "color": "black",
+    "opponent": "RedMonk23",
+    "rated": true,
+    "rating": 867,
+    "outcome": "win",
+    "opening": "Caro Kann Defense Advance Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/191025144204",
     "end_time": 1798416635,
     "date": "2026-12-28",
