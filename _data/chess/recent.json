@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.chess.com/game/live/191172052730",
+    "opponent": "SlizyDE",
+    "date": "2026-12-29",
+    "mode": "blitz",
+    "color": "white",
+    "outcome": "loss",
+    "reason": "by resignation",
+    "fen": "8/4Rpk1/6pp/p7/B7/PP6/3r1qPP/4R1K1 w - - 0 33",
+    "board": "/assets/chess/recent/live-191172052730.svg"
+  },
+  {
     "url": "https://www.chess.com/game/live/191171396346",
     "opponent": "skopeloss58",
     "date": "2026-12-29",
@@ -97,16 +108,5 @@
     "reason": "by checkmate",
     "fen": "1Q1k1b1r/4r2p/2Bp1ppn/q1p1p3/4P3/2PP1N2/P4PPP/1R3RK1 b - - 5 25",
     "board": "/assets/chess/recent/live-191137080336.svg"
-  },
-  {
-    "url": "https://www.chess.com/game/live/191137043218",
-    "opponent": "juicte",
-    "date": "2026-12-29",
-    "mode": "bullet",
-    "color": "black",
-    "outcome": "loss",
-    "reason": "by resignation",
-    "fen": "rnb2rk1/pp3ppp/3Qp3/2p5/8/1N2B3/PPP2PPP/R3KB1R b KQ - 0 12",
-    "board": "/assets/chess/recent/live-191137043218.svg"
   }
 ]

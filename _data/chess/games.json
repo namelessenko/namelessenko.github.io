@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://www.chess.com/game/live/191172052730",
+    "end_time": 1798542410,
+    "date": "2026-12-29",
+    "mode": "blitz",
+    "color": "white",
+    "opponent": "SlizyDE",
+    "rated": true,
+    "rating": 878,
+    "outcome": "loss",
+    "opening": "Sicilian Defense Open Accelerated Dragon Exchange Variation"
+  },
+  {
     "url": "https://www.chess.com/game/live/191171396346",
     "end_time": 1798541820,
     "date": "2026-12-29",
@@ -46061,7 +46073,7 @@
     "date": "2024-10-19",
     "mode": "rapid",
     "color": "white",
-    "opponent": "marccollinsalazar",
+    "opponent": "Kolinsz1",
     "rated": true,
     "rating": 245,
     "outcome": "loss",
