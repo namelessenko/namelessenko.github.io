@@ -1,7 +1,7 @@
 {
   "username": "namelessenko",
-  "total": 3962,
-  "last_game": "2026-12-28",
+  "total": 3996,
+  "last_game": "2026-12-29",
   "by_mode": [
     {
       "name": "rapid",
@@ -14,20 +14,20 @@
     },
     {
       "name": "blitz",
-      "total": 1695,
-      "win": 846,
-      "draw": 64,
-      "loss": 785,
-      "latest_rating": 867,
+      "total": 1720,
+      "win": 859,
+      "draw": 65,
+      "loss": 796,
+      "latest_rating": 886,
       "peak_rating": 969
     },
     {
       "name": "bullet",
-      "total": 78,
-      "win": 38,
+      "total": 87,
+      "win": 42,
       "draw": 0,
-      "loss": 40,
-      "latest_rating": 552,
+      "loss": 45,
+      "latest_rating": 528,
       "peak_rating": 1085
     },
     {
@@ -41,29 +41,29 @@
     }
   ],
   "results": {
-    "win": 1966,
-    "draw": 166,
-    "loss": 1830
+    "win": 1983,
+    "draw": 167,
+    "loss": 1846
   },
   "top_openings": [
     {
       "name": "Caro Kann Defense",
-      "games": 350,
-      "wins": 184
+      "games": 354,
+      "wins": 187
     },
     {
       "name": "Italian Game",
-      "games": 167,
-      "wins": 74
+      "games": 170,
+      "wins": 76
     },
     {
       "name": "Caro Kann Defense Exchange Variation",
-      "games": 149,
-      "wins": 78
+      "games": 151,
+      "wins": 80
     },
     {
       "name": "Kings Pawn Opening Kings Knight Variation",
-      "games": 132,
+      "games": 134,
       "wins": 69
     },
     {
