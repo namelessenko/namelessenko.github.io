@@ -1,7 +1,7 @@
 {
   "username": "namelessenko",
-  "total": 4016,
-  "last_game": "2026-12-31",
+  "total": 4023,
+  "last_game": "2027-01-02",
   "by_mode": [
     {
       "name": "rapid",
@@ -14,11 +14,11 @@
     },
     {
       "name": "blitz",
-      "total": 1740,
-      "win": 870,
+      "total": 1747,
+      "win": 873,
       "draw": 65,
-      "loss": 805,
-      "latest_rating": 904,
+      "loss": 809,
+      "latest_rating": 898,
       "peak_rating": 969
     },
     {
@@ -41,14 +41,14 @@
     }
   ],
   "results": {
-    "win": 1994,
+    "win": 1997,
     "draw": 167,
-    "loss": 1855
+    "loss": 1859
   },
   "top_openings": [
     {
       "name": "Caro Kann Defense",
-      "games": 357,
+      "games": 358,
       "wins": 188
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "name": "Caro Kann Defense Exchange Variation",
-      "games": 153,
-      "wins": 81
+      "games": 156,
+      "wins": 83
     },
     {
       "name": "Kings Pawn Opening Kings Knight Variation",
@@ -73,7 +73,7 @@
     },
     {
       "name": "Scandinavian Defense Mieses Kotrc Variation",
-      "games": 112,
+      "games": 113,
       "wins": 60
     }
   ]
